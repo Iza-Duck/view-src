@@ -1,0 +1,101 @@
+
+html {
+    height: auto;
+    overflow-y: auto;
+}
+
+body {
+    margin: 1rem;
+    background-color: rgb(110, 34, 96);
+    color: white;
+    font-size: 5rem;
+    overflow: hidden;
+}
+h1 {
+    color: white;
+    font-size: 3.5rem;
+    font-family:'Times New Roman', Times, serif;
+    text-align: center;
+
+}
+
+h2 {
+    color: white;
+    font-size: 2rem;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+h3 {
+	color: white;
+	font-size: 4rem;
+	font-family: 'Times New Roman', Times, serif;
+    padding-top: 80;
+	text-align: center;
+    transition: font-size 0.25s ease;
+    outline: none;
+}
+
+h3:focus{
+    font-size: 160px;
+}
+
+h4 {
+    color: white;
+	font-size: 5rem;
+	font-family: 'Times New Roman', Times, serif;
+    padding-top: 100;
+	text-align: center;
+}
+
+p {
+    color: white;
+    font-size: 2rem;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+.floating-image {
+	animation: floatUpDown 3s ease-in-out infinite;
+	}
+
+	@keyframes floatUpDown {
+	0% {
+		transform: translateY(0px);
+	}
+	100% {
+		transform: translateY(-15px);
+	}
+	}
+
+.floating-image2 {
+    animation: floatDownUp 3s ease-in-out infinite;
+}
+    @keyframes floatDownUp {
+    0% {
+        transform: translateY(-15px); 
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+.floating-image2:hover {
+    transform: scale(1.8);
+}
+
+.slide {
+    animation: slide 2.5s ease-out forwards;
+}
+
+@keyframes slide {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
